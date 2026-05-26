@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Olmaliq 1-son Texnikumi informatika o'quv resursi — o'zbek tilida bepul darslar va interaktiv testlar" />
+  <title>Informatika | 1-son Texnikumi — Olmaliq</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ─── HEADER ─── -->
+<header>
+  <div class="header-inner">
+    <a class="logo" href="#" onclick="showSection('home-section')">
+      <div class="logo-icon">💡</div>
+      <div class="logo-text">
+        <h1>Informatika</h1>
+        <p>1-son Texnikumi — Olmaliq</p>
+      </div>
+    </a>
+    <nav>
+      <a href="#" data-section="home-section" class="active">🏠 Bosh sahifa</a>
+      <a href="#" data-section="modules-section">📚 Mavzular</a>
+      <a href="#" data-section="test-section">✏️ Test</a>
+      <a href="#" data-section="about-section">ℹ️ Haqida</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ─── HOME ─── -->
+<div id="home-section" class="page-section">
+  <div class="hero">
+    <h2>🎓 Informatikani o'rgan!</h2>
+    <p>Olmaliq 1-son Texnikumi o'quvchilari uchun bepul, o'zbek tilida, interaktiv o'quv resursi</p>
+    <div>
+      <button class="btn btn-primary" onclick="showSection('modules-section'); document.querySelectorAll('nav a').forEach(l=>l.classList.remove('active')); document.querySelectorAll('nav a')[1].classList.add('active')">
+        📚 Mavzularni o'rganish
+      </button>
+      &nbsp;&nbsp;
+      <button class="btn" style="background:rgba(255,255,255,0.2);color:#fff;border:2px solid rgba(255,255,255,0.4)"
+        onclick="showSection('test-section'); document.querySelectorAll('nav a').forEach(l=>l.classList.remove('active')); document.querySelectorAll('nav a')[2].classList.add('active')">
+        ✏️ Test topshirish
+      </button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">6</span>
+        <span class="stat-label">Ta bo'lim</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">42</span>
+        <span class="stat-label">Ta mavzu</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">30+</span>
+        <span class="stat-label">Ta test savoli</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">🆓</span>
+        <span class="stat-label">Bepul</span>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <h2 class="section-title">🔥 Bo'limlar</h2>
+      <div class="modules-grid" id="home-modules-grid"></div>
+    </section>
+
+    <section style="background:var(--card);border-radius:var(--radius);padding:32px;box-shadow:var(--shadow)">
+      <h2 class="section-title">🚀 Qanday foydalanish kerak?</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px">
+        <div style="text-align:center;padding:20px">
+          <div style="font-size:2.5rem;margin-bottom:12px">📖</div>
+          <h3 style="margin-bottom:8px;font-size:1rem">1. Mavzu tanlang</h3>
+          <p style="font-size:0.85rem;color:var(--muted)">Qiziqtirgan bo'limni bosing va mavzular ro'yxatini ko'ring</p>
+        </div>
+        <div style="text-align:center;padding:20px">
+          <div style="font-size:2.5rem;margin-bottom:12px">✏️</div>
+          <h3 style="margin-bottom:8px;font-size:1rem">2. Test topshiring</h3>
+          <p style="font-size:0.85rem;color:var(--muted)">Har bir bo'lim bo'yicha 5 ta savoldan iborat test</p>
+        </div>
+        <div style="text-align:center;padding:20px">
+          <div style="font-size:2.5rem;margin-bottom:12px">🏆</div>
+          <h3 style="margin-bottom:8px;font-size:1rem">3. Natijani ko'ring</h3>
+          <p style="font-size:0.85rem;color:var(--muted)">To'g'ri va noto'g'ri javoblarni ko'rib, qayta urinib ko'ring</p>
+        </div>
+        <div style="text-align:center;padding:20px">
+          <div style="font-size:2.5rem;margin-bottom:12px">🔄</div>
+          <h3 style="margin-bottom:8px;font-size:1rem">4. Takrorlang</h3>
+          <p style="font-size:0.85rem;color:var(--muted)">80% dan yuqori natija olguncha mavzuni qayta o'rganing</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- ─── MODULES ─── -->
+<div id="modules-section" class="page-section" style="display:none">
+  <main>
+    <section>
+      <h2 class="section-title">📚 Barcha mavzular</h2>
+      <p style="margin-bottom:24px;color:var(--muted)">Bo'limni bosing — mavzular ro'yxatini ko'ring va test topshiring</p>
+      <div class="modules-grid" id="modules-grid"></div>
+    </section>
+  </main>
+</div>
+
+<!-- ─── TEST ─── -->
+<div id="test-section" class="page-section" style="display:none">
+  <main>
+    <section>
+      <h2 class="section-title">✏️ O'z-o'zini tekshirish testi</h2>
+      <p style="margin-bottom:20px;color:var(--muted)">Bo'lim tanlang va testni boshlang:</p>
+
+      <div class="test-module-select" id="test-module-select"></div>
+
+      <!-- Test container -->
+      <div class="test-container" id="test-container" style="display:none">
+        <div class="test-progress">
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill" style="width:0%"></div>
+          </div>
+          <div class="progress-text" id="progress-text">Savol 1 / 5</div>
+        </div>
+
+        <div class="question-card">
+          <p class="question-text" id="question-text"></p>
+          <ul class="options-list" id="options-list"></ul>
+        </div>
+
+        <div class="test-nav">
+          <button class="btn btn-primary" id="next-btn" onclick="nextQuestion()" style="display:none">
+            Keyingisi →
+          </button>
+        </div>
+      </div>
+
+      <!-- Result -->
+      <div class="test-container result-card" id="test-result" style="display:none">
+        <span class="result-emoji" id="result-emoji">🏆</span>
+        <div class="result-score" id="result-score">0%</div>
+        <div class="result-label">Umumiy natija</div>
+
+        <div class="result-breakdown">
+          <div class="breakdown-item">
+            <span class="breakdown-num" id="result-correct" style="color:var(--success)">0</span>
+            <div class="breakdown-text">✅ To'g'ri</div>
+          </div>
+          <div class="breakdown-item">
+            <span class="breakdown-num" id="result-wrong" style="color:var(--danger)">0</span>
+            <div class="breakdown-text">❌ Noto'g'ri</div>
+          </div>
+        </div>
+
+        <p class="result-message" id="result-message"></p>
+
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-primary" onclick="retryTest()">🔄 Qayta urinish</button>
+          <button class="btn btn-outline" onclick="showSection('modules-section'); document.querySelectorAll('nav a').forEach(l=>l.classList.remove('active')); document.querySelectorAll('nav a')[1].classList.add('active')">
+            📚 Mavzularga qaytish
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- ─── ABOUT ─── -->
+<div id="about-section" class="page-section" style="display:none">
+  <main>
+    <section>
+      <h2 class="section-title">ℹ️ Sayt haqida</h2>
+      <div style="background:var(--card);border-radius:var(--radius);padding:32px;box-shadow:var(--shadow);max-width:700px">
+        <p style="margin-bottom:16px">Bu sayt <strong>Toshkent viloyati, Olmaliq shahri 1-son Texnikumi</strong> o'quvchilari uchun yaratilgan bepul informatika o'quv resursidir.</p>
+        <p style="margin-bottom:16px">Sayt <strong>Toshkent axborot texnologiyalari universiteti</strong> (TATU) dasturiy injiniring yo'nalishi talabasi tomonidan diplom loyiha oldi amaliyoti doirasida ishlab chiqildi (2026-yil).</p>
+
+        <hr style="border:none;border-top:1px solid var(--border);margin:24px 0">
+
+        <h3 style="margin-bottom:12px;font-size:1rem">🛠️ Texnik ma'lumot</h3>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:8px">
+          <li>📄 <strong>Frontend:</strong> HTML5, CSS3, JavaScript (Vanilla)</li>
+          <li>📦 <strong>Ma'lumotlar:</strong> JSON (data.json)</li>
+          <li>🌐 <strong>Hosting:</strong> GitHub Pages (bepul)</li>
+          <li>📱 <strong>Responsive:</strong> Mobil va kompyuter uchun moslashgan</li>
+        </ul>
+
+        <hr style="border:none;border-top:1px solid var(--border);margin:24px 0">
+
+        <h3 style="margin-bottom:12px;font-size:1rem">📚 Bo'limlar</h3>
+        <div id="about-modules-list" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+
+        <hr style="border:none;border-top:1px solid var(--border);margin:24px 0">
+
+        <p style="color:var(--muted);font-size:0.85rem">© 2026 — Barcha huquqlar himoyalangan. Saytdan ta'lim maqsadida erkin foydalanish mumkin.</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- ─── MODULE MODAL ─── -->
+<div id="overlay" class="overlay">
+  <div class="modal">
+    <div class="modal-header">
+      <div class="modal-header-left">
+        <span class="modal-icon" id="modal-icon">📚</span>
+        <div>
+          <div class="modal-title" id="modal-title">Mavzu</div>
+          <div class="modal-subtitle" id="modal-subtitle"></div>
+        </div>
+      </div>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <h4 style="margin-bottom:14px;font-size:0.9rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.5px">📋 Mavzular ro'yxati</h4>
+      <ul class="topics-list" id="modal-topics"></ul>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-primary" id="modal-test-btn">✏️ Test topshirish</button>
+      <button class="btn btn-outline" onclick="closeModal()">Yopish</button>
+    </div>
+  </div>
+</div>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <p>
+    <strong>Informatika o'quv sayti</strong> — Olmaliq 1-son Texnikumi &nbsp;|&nbsp;
+    TATU amaliyot loyihasi &nbsp;|&nbsp; 2026
+  </p>
+  <p style="margin-top:6px;font-size:0.78rem">
+    Barcha materiallar o'zbek tilida • Bepul • GitHub Pages hosting
+  </p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // Home page also needs module cards
+  window.addEventListener('DOMContentLoaded', () => {
+    setTimeout(() => {
+      if (siteData) {
+        const homeGrid = document.getElementById('home-modules-grid');
+        if (homeGrid) homeGrid.innerHTML = document.getElementById('modules-grid').innerHTML;
+
+        // About page module tags
+        const aboutList = document.getElementById('about-modules-list');
+        if (aboutList) {
+          aboutList.innerHTML = siteData.modules.map(m =>
+            `<span style="background:var(--bg);padding:6px 14px;border-radius:20px;font-size:0.85rem;font-weight:600">${m.icon} ${m.title}</span>`
+          ).join('');
+        }
+      }
+    }, 300);
+  });
+</script>
+</body>
+</html>

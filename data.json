@@ -1,0 +1,287 @@
+{
+  "site": {
+    "name": "Informatika — 1-son Texnikumi",
+    "subtitle": "Olmaliq shahri o'quvchilari uchun bepul o'quv resursi",
+    "year": "2026"
+  },
+  "modules": [
+    {
+      "id": "kompyuter",
+      "title": "Kompyuter asoslari",
+      "icon": "🖥️",
+      "color": "#3B82F6",
+      "description": "Kompyuter tuzilishi, qurilmalar va operatsion tizim",
+      "topics": [
+        "Kompyuterning asosiy qismlari: protsessor, RAM, HDD/SSD",
+        "Kirish qurilmalari: klaviatura, sichqoncha, skaner",
+        "Chiqish qurilmalari: monitor, printer, dinamik",
+        "Operatsion tizim nima va u nima uchun kerak?",
+        "Windows: Ish stoli, Vazifalar paneli, Fayl menejeri",
+        "Fayl va papkalar bilan ishlash: yaratish, nusxalash, o'chirish",
+        "Kompyuter xavfsizligi: parol, blokirovka, yangilanishlar"
+      ]
+    },
+    {
+      "id": "office",
+      "title": "MS Office",
+      "icon": "📄",
+      "color": "#10B981",
+      "description": "Word, Excel va PowerPoint dasturlari",
+      "topics": [
+        "MS Word: hujjat yaratish va formatlash",
+        "MS Word: jadval qo'shish va tahrirlash",
+        "MS Word: rasmlar va ob'ektlar",
+        "MS Excel: elektron jadval asoslari",
+        "MS Excel: formulalar va funksiyalar (SUM, AVERAGE, IF)",
+        "MS Excel: diagramma va grafik yaratish",
+        "MS PowerPoint: taqdimot yaratish va animatsiya"
+      ]
+    },
+    {
+      "id": "internet",
+      "title": "Internet va xavfsizlik",
+      "icon": "🌐",
+      "color": "#8B5CF6",
+      "description": "Internet, brauzer va raqamli xavfsizlik",
+      "topics": [
+        "Internet nima? WWW va brauzerlar",
+        "Qidiruv tizimlari: Google, Yandex bilan ishlash",
+        "Elektron pochta (e-mail): yuborish va qabul qilish",
+        "Ijtimoiy tarmoqlar: xavfsiz foydalanish qoidalari",
+        "Kompyuter viruslari va antivirus dasturlari",
+        "Kuchli parol yaratish va saqlash",
+        "Fishing va kiberjinoyatchilikdan himoya"
+      ]
+    },
+    {
+      "id": "dasturlash",
+      "title": "Dasturlash asoslari",
+      "icon": "💻",
+      "color": "#F59E0B",
+      "description": "Algoritm, Scratch va Python bilan tanishish",
+      "topics": [
+        "Algoritm nima? Kundalik hayotdagi algoritmlar",
+        "Blok-sxemalar: shartli va takrorlash bloklari",
+        "Scratch: sahna, sprite va buyruqlar",
+        "Scratch: harakatlar, ovoz va ko'rinish bloklari",
+        "Python: o'zgaruvchilar va ma'lumot turlari",
+        "Python: if-else shartli operatori",
+        "Python: for va while tsikllari"
+      ]
+    },
+    {
+      "id": "html",
+      "title": "Web texnologiyalar",
+      "icon": "🌍",
+      "color": "#EF4444",
+      "description": "HTML, CSS va JavaScript asoslari",
+      "topics": [
+        "HTML nima? Web-sahifaning tuzilmasi",
+        "Asosiy HTML teglar: h1-h6, p, a, img, ul, table",
+        "CSS nima? Selektor, xususiyat va qiymat",
+        "CSS: rang, shrift, o'lcham va joylashuv",
+        "CSS: Flexbox bilan tartib yaratish",
+        "JavaScript: o'zgaruvchilar, funksiyalar va hodisalar",
+        "GitHub va GitHub Pages orqali sayt joylashtirish"
+      ]
+    },
+    {
+      "id": "multimedia",
+      "title": "Multimedia",
+      "icon": "🎨",
+      "color": "#EC4899",
+      "description": "Grafik, audio va video texnologiyalar",
+      "topics": [
+        "Raster va vektor grafikalar farqi",
+        "Paint dasturida rasm yaratish",
+        "Rasm formatlari: JPG, PNG, GIF, SVG",
+        "Audio fayllar: MP3, WAV formatlari",
+        "Video fayllar: MP4, AVI formatlari",
+        "Prezentatsiya uchun rasm va video qo'shish",
+        "Onlayn grafik vositalar: Canva bilan ishlash"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "moduleId": "kompyuter",
+      "questions": [
+        {
+          "q": "Kompyuterning 'miyasi' deb ataladigan qism qaysi?",
+          "options": ["RAM", "Monitor", "Protsessor (CPU)", "Klaviatura"],
+          "answer": 2
+        },
+        {
+          "q": "Qaysi qurilma ma'lumotni vaqtincha saqlaydi va kompyuter o'chganda o'chib ketadi?",
+          "options": ["HDD", "RAM", "SSD", "USB flesh"],
+          "answer": 1
+        },
+        {
+          "q": "Fayl kengaytmasi nima vazifani bajaradi?",
+          "options": ["Faylni himoya qiladi", "Fayl turini ko'rsatadi", "Fayl hajmini kamaytiradi", "Faylni tezlashtiradi"],
+          "answer": 1
+        },
+        {
+          "q": "Windows'da tizimga kirish uchun foydalaniladigan kalit tugma kombinatsiyasi qaysi?",
+          "options": ["Ctrl+Alt+Del", "Ctrl+Shift+Esc", "Win+L", "Alt+F4"],
+          "answer": 0
+        },
+        {
+          "q": "Printer qaysi turdagi qurilma?",
+          "options": ["Kirish qurilmasi", "Saqlash qurilmasi", "Chiqish qurilmasi", "Qayta ishlash qurilmasi"],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "moduleId": "office",
+      "questions": [
+        {
+          "q": "MS Excel'da qo'shish formulasi qanday yoziladi?",
+          "options": ["=ADD(A1,B1)", "=SUM(A1:B1)", "=PLUS(A1+B1)", "=TOTAL(A1,B1)"],
+          "answer": 1
+        },
+        {
+          "q": "MS Word'da matnni qalin (bold) qilish uchun qaysi tugmalar ishlatiladi?",
+          "options": ["Ctrl+I", "Ctrl+U", "Ctrl+B", "Ctrl+D"],
+          "answer": 2
+        },
+        {
+          "q": "MS Excel'da o'rtacha qiymatni hisoblash uchun qaysi funksiya ishlatiladi?",
+          "options": ["=MEAN()", "=MIDDLE()", "=AVERAGE()", "=MED()"],
+          "answer": 2
+        },
+        {
+          "q": "MS PowerPoint'da yangi slayd qo'shish uchun qaysi tugma ishlatiladi?",
+          "options": ["Ctrl+N", "Ctrl+M", "Ctrl+S", "Ctrl+P"],
+          "answer": 1
+        },
+        {
+          "q": "MS Excel'da shartli funksiya qaysi?",
+          "options": ["=IF()", "=WHEN()", "=CASE()", "=CHECK()"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "moduleId": "internet",
+      "questions": [
+        {
+          "q": "URL nima?",
+          "options": ["Dasturlash tili", "Veb-sayt manzili", "Brauzer turi", "Virus nomi"],
+          "answer": 1
+        },
+        {
+          "q": "Fishing hujumi nima?",
+          "options": ["Tez internet", "Aldov orqali ma'lumot o'g'irlash", "Tez qidiruv", "Video ko'rish"],
+          "answer": 1
+        },
+        {
+          "q": "Qaysi parol eng xavfsiz?",
+          "options": ["12345678", "Muhammad1990", "X#9kL!2mQp", "qwerty"],
+          "answer": 2
+        },
+        {
+          "q": "HTTPS va HTTP farqi nima?",
+          "options": ["HTTPS tezroq", "HTTPS ma'lumotni shifrlaydi", "HTTP yangroq", "Farqi yo'q"],
+          "answer": 1
+        },
+        {
+          "q": "Antivirus dasturi nima qiladi?",
+          "options": ["Internetni tezlashtiradi", "Kompyuterni sovitadi", "Zararli dasturlardan himoya qiladi", "Batareya tejaydi"],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "moduleId": "dasturlash",
+      "questions": [
+        {
+          "q": "Algoritm nima?",
+          "options": ["Dasturlash tili", "Muammoni hal qilish uchun qadamba-qadam yo'riqnoma", "Kompyuter qismi", "Internet protokoli"],
+          "answer": 1
+        },
+        {
+          "q": "Python'da ekranga matn chiqarish uchun qaysi buyruq ishlatiladi?",
+          "options": ["echo()", "console.log()", "print()", "write()"],
+          "answer": 2
+        },
+        {
+          "q": "Scratch'da sprite nima?",
+          "options": ["Fon rasmi", "Boshqariladigan belgi yoki ob'ekt", "Tovush fayli", "O'yin qoidasi"],
+          "answer": 1
+        },
+        {
+          "q": "Python'da 1 dan 10 gacha sonlarni chiqarish uchun qaysi tsikl mos keladi?",
+          "options": ["for i in range(1, 11):", "while i < 10:", "loop(1, 10):", "repeat(10):"],
+          "answer": 0
+        },
+        {
+          "q": "Blok-sxemada romb shakli nimani bildiradi?",
+          "options": ["Boshlash/tugash", "Hisoblash amali", "Shartli tekshirish", "Ma'lumot kiritish"],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "moduleId": "html",
+      "questions": [
+        {
+          "q": "HTML'da sarlavha yaratish uchun qaysi teg ishlatiladi?",
+          "options": ["<title>", "<head>", "<h1>", "<header>"],
+          "answer": 2
+        },
+        {
+          "q": "CSS'da matn rangini o'zgartirish uchun qaysi xususiyat ishlatiladi?",
+          "options": ["font-color", "text-color", "color", "foreground"],
+          "answer": 2
+        },
+        {
+          "q": "HTML'da havola (link) yaratish uchun qaysi teg ishlatiladi?",
+          "options": ["<link>", "<a>", "<href>", "<url>"],
+          "answer": 1
+        },
+        {
+          "q": "GitHub Pages nima uchun ishlatiladi?",
+          "options": ["Kod yozish uchun", "Veb-saytni bepul hostingga joylashtirish uchun", "Rasmlarni saqlash uchun", "Video ko'rish uchun"],
+          "answer": 1
+        },
+        {
+          "q": "JavaScript'da tugma bosilganda ishlaydigan funksiyani ulash uchun qaysi atribut ishlatiladi?",
+          "options": ["onpress", "onclick", "onbutton", "onaction"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "moduleId": "multimedia",
+      "questions": [
+        {
+          "q": "PNG va JPG formatlaridan qaysi biri shaffof fon (transparency) qo'llab-quvvatlaydi?",
+          "options": ["JPG", "PNG", "Ikkalasi ham", "Hech biri"],
+          "answer": 1
+        },
+        {
+          "q": "Vektor grafika nima?",
+          "options": ["Piksellardan iborat rasm", "Matematik formulalar orqali chizilgan rasm", "Foto kamera tasviri", "Video fayl"],
+          "answer": 1
+        },
+        {
+          "q": "Canva nima?",
+          "options": ["Dasturlash tili", "Onlayn grafik dizayn vositasi", "Video tahrirlash dasturi", "Brauzer"],
+          "answer": 1
+        },
+        {
+          "q": "MP3 fayl formati qaysi turdagi media uchun?",
+          "options": ["Video", "Rasm", "Audio", "Matn"],
+          "answer": 2
+        },
+        {
+          "q": "Rasm hajmini kamaytirish uchun qaysi format ko'proq siqiladi?",
+          "options": ["PNG", "BMP", "JPG", "GIF"],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}
